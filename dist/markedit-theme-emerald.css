@@ -28,6 +28,7 @@
     --emerald-selection: #b3d7ff;
     --emerald-caret: #007aff;
     --emerald-active-line: #e6efdd;
+    --emerald-inline-code-background: rgba(173, 188, 164, 0.2);
     --emerald-invisibles: #aaac9e;
     --emerald-inserted: #008548;
     --emerald-deleted: #c72422;
@@ -52,6 +53,7 @@
     --emerald-selection: #3f638b;
     --emerald-caret: #007aff;
     --emerald-active-line: #173b1b;
+    --emerald-inline-code-background: rgba(34, 138, 180, 0.2);
     --emerald-invisibles: #7b8870;
     --emerald-inserted: #00de75;
     --emerald-deleted: #ff8c7f;
@@ -107,7 +109,7 @@
   --markedit-markdown-link-destination-color: var(--emerald-link);
   --markedit-markdown-inline-code-color: var(--emerald-string);
   --markedit-markdown-inline-code-text-shadow: none;
-  --markedit-markdown-inline-code-background-color: var(--emerald-active-line);
+  --markedit-markdown-inline-code-background-color: var(--emerald-inline-code-background);
   --markedit-markdown-divider-color: var(--emerald-invisibles);
   --markedit-markdown-divider-text-shadow: none;
   --markedit-markdown-code-info-color: var(--emerald-comment);
