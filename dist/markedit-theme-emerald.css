@@ -80,7 +80,6 @@
   --markedit-gutter-color: var(--emerald-comment);
   --markedit-gutter-background-color: var(--emerald-background);
   --markedit-gutter-active-color: var(--emerald-text);
-  --markedit-gutter-active-background-color: var(--emerald-active-line);
   --markedit-fold-color: var(--emerald-comment);
   --markedit-fold-placeholder-background-color: transparent;
   --markedit-invisibles-color: var(--emerald-invisibles);
