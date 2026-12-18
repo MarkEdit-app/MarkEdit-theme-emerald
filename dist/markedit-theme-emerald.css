@@ -26,6 +26,7 @@
     --emerald-member: #006752;
     --emerald-other-member: #6f4c00;
     --emerald-selection: #b3d7ff;
+    --emerald-selection-match: rgba(255, 176, 0, 0.3);
     --emerald-caret: #007aff;
     --emerald-active-line: #e6efdd;
     --emerald-inline-code-background: rgba(173, 188, 164, 0.2);
@@ -51,6 +52,7 @@
     --emerald-member: #22aba1;
     --emerald-other-member: #a6973b;
     --emerald-selection: #3f638b;
+    --emerald-selection-match: rgba(255, 191, 71, 0.3);
     --emerald-caret: #007aff;
     --emerald-active-line: #173b1b;
     --emerald-inline-code-background: rgba(34, 138, 180, 0.2);
@@ -66,7 +68,7 @@
   --markedit-caret-color: var(--emerald-caret);
   --markedit-selection-background-color: var(--emerald-selection);
   --markedit-selection-match-color: var(--emerald-text);
-  --markedit-selection-match-background-color: var(--emerald-selection);
+  --markedit-selection-match-background-color: var(--emerald-selection-match);
   --markedit-search-match-color: var(--emerald-text);
   --markedit-search-match-background-color: var(--emerald-active-line);
   --markedit-search-match-outline: 1px solid var(--emerald-keyword);
